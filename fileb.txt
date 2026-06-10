@@ -1,1 +1,2 @@
 this is file bgit status
+letus make changes
